@@ -8,7 +8,7 @@ I'm a software engineer with solid experience in cloud infrastructure, DevOps, G
 
 
 - 🌍 I'm based in Lajeado, Brazil
-- 🚀 I'm currently working on [Univates](https://univates.br) as a Professor, and [ITpS](https://itps.org.br) as a DevOps Engineer.
+- 🚀 I'm currently working on [Univates](https://univates.br) as a Professor, and AI/DevOps Engineer.
 - 🌱 I’m currently learning **DevOps, CyberSecutiry, and AI.**
 - 📝 I regularly write articles on [https://roveeb.com](https://roveeb.com)
 - ✉️ You can contact me at [contato@roveeb.com](mailto:contato@roveeb.com)
