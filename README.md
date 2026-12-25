@@ -1,16 +1,20 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Mateus Roveda
 =====================================================================================================================================
 
-DevOps Engineer and Professor
------------------------------
+Software Engineer and Professor
+-------------------------------
 
-I'm a software engineer with solid experience in cloud infrastructure, DevOps, GNU/Linux and teaching. More than 6 years of experience and knowledge in tools such as Ansible, Terraform, JavaScript, ShellScript, AWS, Docker, Kubernetes, Jenkins, Github Actions, Gitlab CI and more...
+I'm a software engineer and professor at Univates, with a master's degree in Applied Computing from Unisinos. My research asks how to evaluate systems by their effect on decisions, not just by technical metrics.
 
+- **[ViSPAC](https://doi.org/10.1177/20552076261509220)** (Digital Health, 2026): in a simulation study, I cut transmitted vital-sign data by 94.95% and measured the cost: lower agreement with the NEWS2 clinical score than a static alternative. [Code](https://github.com/mateusrovedaa/dissertacao).
+- **[Prefa Digital](https://prefa.digital)**: govtech I co-founded to build digital products for Brazilian city halls. Prefa Assistant is designed for citizen service in natural language, and Prefa Portal for accessible official information.
+- **[PetsRS](https://github.com/petsrs/petsrs)**: open source platform I co-created to reunite lost pets with their families after the floods in Rio Grande do Sul.
+- **[Universidade Brasileira Livre](https://github.com/Universidade-Livre/ciencia-da-computacao)**: free computer science education in Portuguese, where I'm a community lead.
 
 - 🌍 I'm based in Lajeado, Brazil
-- 🚀 I'm currently working on [Univates](https://univates.br) as a Professor, and AI/DevOps Engineer.
-- 🌱 I’m currently learning **DevOps, CyberSecutiry, and AI.**
-- 📝 I regularly write articles on [https://roveeb.com](https://roveeb.com)
+- 🚀 I'm currently working on [Univates](https://univates.br) as a Professor and AI/DevOps Engineer, and on [Prefa Digital](https://prefa.digital) as a co-founder.
+- 🌱 I’m currently learning **DevOps, cybersecurity, and AI.**
+- 📝 I regularly write articles on [https://roveda.dev](https://roveda.dev)
 - ✉️ You can contact me at [contato@roveeb.com](mailto:contato@roveeb.com)
 
 ### Skills 
@@ -41,7 +45,7 @@ I'm a software engineer with solid experience in cloud infrastructure, DevOps, G
   <a href="https://www.x.com/mateusrovedaa" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="32" height="32" alt="X"/>
   </a>
-  <a href="https://www.youtube.com/@roveeb" target="_blank" rel="noreferrer">
+  <a href="https://www.youtube.com/@roveda-dev" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube"/>
   </a>
   <a href="https://www.twitch.tv/universidade_livre" target="_blank" rel="noreferrer">
