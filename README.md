@@ -12,10 +12,11 @@ I'm a software engineer and professor at Univates, with a master's degree in App
 - **[Universidade Brasileira Livre](https://github.com/Universidade-Livre/ciencia-da-computacao)**: free computer science education in Portuguese, where I'm a community lead.
 
 - 🌍 I'm based in Lajeado, Brazil
-- 🚀 I'm currently working on [Univates](https://univates.br) as a Professor and AI/DevOps Engineer, and on [Prefa Digital](https://prefa.digital) as a co-founder.
+- 🎓 PhD in progress in [biotechnology at Univates ](https://www.univates.br/ppgbiotec/)
+- 🚀 I'm currently working on [Univates](https://univates.br) as a Professor, and on [Prefa Digital](https://prefa.digital) as a co-founder.
 - 🌱 I’m currently learning **DevOps, cybersecurity, and AI.**
 - 📝 I regularly write articles on [https://roveda.dev](https://roveda.dev)
-- ✉️ You can contact me at [contato@roveeb.com](mailto:contato@roveeb.com)
+- ✉️ You can contact me at [mateus@roveda.dev](mailto:mateus@roveda.dev)
 
 ### Skills 
 - Infrastructure management
@@ -25,6 +26,7 @@ I'm a software engineer and professor at Univates, with a master's degree in App
 - Ansible, Docker, Kubernetes
 - GitLab CI, Github Actions
 - AWS
+- AI, Harness, ...
 - ...
                     
 ### Socials
